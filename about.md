@@ -38,5 +38,4 @@ My interests center on applied LLM research, especially generation quality, eval
 
 - LinkedIn: [linkedin.com/in/soleaf](https://www.linkedin.com/in/soleaf/){:target="_blank" rel="noopener noreferrer"}
 - Blog: [flonelin.wordpress.com](https://flonelin.wordpress.com){:target="_blank" rel="noopener noreferrer"}
-- GitHub: [github.com/muted-color](https://github.com/muted-color){:target="_blank" rel="noopener noreferrer"}
-- GitHub: [github.com/oy-ilho](https://github.com/oy-ilho){:target="_blank" rel="noopener noreferrer"}
+- GitHub: [github.com/flonelin](https://github.com/flonelin){:target="_blank" rel="noopener noreferrer"}
